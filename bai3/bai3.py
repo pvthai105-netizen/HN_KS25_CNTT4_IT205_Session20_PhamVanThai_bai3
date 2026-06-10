@@ -1,8 +1,11 @@
 import logging
 logging.basicConfig(
-    filename="tournament_app.log",
     level=logging.INFO,
-    format="%(asctime)s - %(levelname)s - %(message)s"
+    format="%(asctime)s - %(levelname)s - %(message)s",
+    handlers=[
+        logging.FileHandler("tournament_app.log"),
+        logging.StreamHandler()
+    ]
 )
 
 
